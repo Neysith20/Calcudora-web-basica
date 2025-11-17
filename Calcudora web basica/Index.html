@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Web Básica</title> <!-- Título de la pestaña del navegador -->
+    <link rel="stylesheet" href="style.css">  <!-- Enlace al archivo CSS externo que contiene los estilos de la calculadora -->
+</head>
+<body>
+    <div class="calculadora"> <!-- Contenedor principal de la calculadora -->
+        <input type="text" id="pantalla" readonly>
+
+        <div class="botones">
+            <!-- Fila de botones de operaciones y limpieza -->
+            <button class="operator limpiar">C</button> <!-- Botón para limpiar toda la entrada -->
+            <button class="operator">%</button> <!-- Botón para calcular porcentaje -->
+            <button class="operator">⌫</button> <!-- Botón para borrar el último carácter (retroceso) -->
+            <button class="operator">÷</button> <button class="numero">7</button> <!-- Botón para división -->
+            <button class="numero">8</button>   <!-- Fila de números 7, 9-->
+            <button class="numero">9</button>
+            <button class="operator">×</button> <!-- Botón para multiplicación -->
+
+            <button class="numero">4</button>  <!-- Fila de números 4,5,6-->
+            <button class="numero">5</button>
+            <button class="numero">6</button>
+            <button class="operator">−</button>  <!-- Botón para recta -->
+
+            <button class="numero">1</button>  <!--Fila de números 1,2,5-->
+            <button class="numero">2</button>
+            <button class="numero">3</button>
+            <button class="operator">+</button><!-- Botón para suma -->
+            
+            <button class="numero cero" style="grid-column: span 2;">0</button> 
+            <button class="numero punto">.</button>  <!-- Botón para el punto decimal -->
+            <button class="igual">=</button>  <!-- Botón para ejecutar el cálculo y mostrar el resultado -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
